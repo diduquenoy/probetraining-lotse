@@ -172,7 +172,7 @@ Die Antworten hängen von den Regeln des jeweiligen Studios ab und werden nicht 
 
 ## 4 · Empfehlung H1, Title, Meta-Description
 
-Alle Punkte sind **Vorschläge**, nichts davon ist umgesetzt. Evidenzstufen nach `Artemisa/04_Marketing/SEO_GEO/Website_Audit_Wissensbasis/README.md`.
+Alle Punkte sind **Vorschläge**, nichts davon ist umgesetzt. Evidenzstufen A (belegt) bis D (Vermutung).
 
 **H1-Kicker „Kostenloses Probetraining" + „Dein erstes Training geht auf uns.":** passt zu den Zahlen. Der Kicker enthält „probetraining" (1.650) und „kostenloses probetraining" (90). Beim echten Kunden „in [Ort]" ergänzen. (Stufe B)
 
